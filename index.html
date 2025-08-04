@@ -1,0 +1,45 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+	<head>
+		<title>To-do List | RivanSoft</title>
+		<meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<script src="https://kit.fontawesome.com/ffc67c8695.js" crossorigin="anonymous"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+    <body>
+        <!-- Main -->
+        <div class="container">
+
+            <!-- Header -->
+            <div class="profile">
+                <div id="date"></div>
+                <h1>RivanSoft To-do List</h1>
+                <h4>Let's get your tasks done!</h4>
+            </div>
+
+            <!-- Input -->
+            <div class="add-task">
+                <input type="text" id="input" placeholder="Add a task">
+                <i id="enter" class="fa-solid fa-circle-plus"></i>
+            </div>
+
+            <!-- List -->
+            <div class="list-task">
+                <h3>Pending Tasks</h3>
+                <button id="clear-completed">Clear All Completed</button>
+                <ul id="list">
+
+                </ul>
+            </div>    
+        </div>
+
+        <!-- Scripts -->
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
